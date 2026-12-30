@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="C4" id="0">
+    <mxGraphModel dx="1781" dy="884" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;fillColor=none;strokeColor=#1168bd;strokeWidth=2;html=1;align=left;verticalAlign=bottom;spacingLeft=12;spacingBottom=8;fontColor=#1168bd;fontSize=12;" value="&lt;b style=&quot;font-size:14px&quot;&gt;CineGest&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Software System]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="480" width="1340" x="330" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="cli" parent="1" style="html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#08427b;fontColor=#08427b;strokeWidth=2.5;fontSize=12;spacing=10;rounded=1;absoluteArcSize=1;arcSize=70;spacingTop=10;" value="&lt;b style=&quot;font-size:15px&quot;&gt;Cliente&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;Registrado y con sesión iniciada" vertex="1">
+          <mxGeometry height="200" width="190" x="20" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="clih" parent="1" style="ellipse;fillColor=#ffffff;strokeColor=#08427b;strokeWidth=2.5;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="75" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="spa" parent="1" style="html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1168bd;fontColor=#1168bd;strokeWidth=2.5;fontSize=12;spacing=10;rounded=1;absoluteArcSize=1;arcSize=12;spacingTop=18;" value="&lt;b style=&quot;font-size:15px&quot;&gt;Aplicación web (SPA)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: JavaScript]&lt;/font&gt;&lt;br&gt;&lt;br&gt;Zona de clientes y panel de administración en el navegador" vertex="1">
+          <mxGeometry height="220" width="220" x="450" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="spab" connectable="0" parent="spa" style="fillColor=#1168bd;strokeColor=#1168bd;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="spad0" connectable="0" parent="spa" style="ellipse;fillColor=#ffffff;strokeColor=none;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="8" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="spad1" connectable="0" parent="spa" style="ellipse;fillColor=#ffffff;strokeColor=none;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="24" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="spad2" connectable="0" parent="spa" style="ellipse;fillColor=#ffffff;strokeColor=none;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="40" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="spau" connectable="0" parent="spa" style="rounded=1;fillColor=#ffffff;strokeColor=none;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="150" x="60" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1168bd;fontColor=#1168bd;strokeWidth=2.5;fontSize=12;spacing=10;rounded=1;absoluteArcSize=1;arcSize=14;" value="&lt;b style=&quot;font-size:15px&quot;&gt;API REST&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: PHP]&lt;/font&gt;&lt;br&gt;&lt;br&gt;Autenticación, roles, validación y reglas de negocio" vertex="1">
+          <mxGeometry height="220" width="220" x="970" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="apip" connectable="0" parent="api" style="text;html=1;fontSize=18;fontStyle=1;fontColor=#1168bd;align=left;" value="&amp;gt;_" vertex="1">
+          <mxGeometry height="24" width="40" x="10" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1168bd;fontColor=#1168bd;strokeWidth=2.5;fontSize=12;spacing=10;shape=cylinder3;boundedLbl=1;size=14;" value="&lt;b style=&quot;font-size:15px&quot;&gt;Base de datos&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: MySQL]&lt;/font&gt;&lt;br&gt;&lt;br&gt;Usuarios, películas, salas, sesiones, entradas y reservas" vertex="1">
+          <mxGeometry height="220" width="210" x="1430" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="pay" parent="1" style="html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#e8890c;fontColor=#e8890c;strokeWidth=2.5;fontSize=12;spacing=10;rounded=1;absoluteArcSize=1;arcSize=20;" value="&lt;b style=&quot;font-size:15px&quot;&gt;Stripe&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Software System]&lt;/font&gt;&lt;br&gt;&lt;br&gt;Pasarela de pago con tarjeta" vertex="1">
+          <mxGeometry height="120" width="220" x="710" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="cli" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=1;exitY=0.2;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;entryPerimeter=0;" target="spa" value="1: Elige sesión y asientos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="330" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="cli" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=1;exitY=0.8;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;entryPerimeter=0;" target="spa" value="4: Introduce la tarjeta&lt;br&gt;y confirma la compra">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="330" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="spa" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=1;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;" target="api" value="2: Pide bloquear los asientos&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[JSON/HTTPS]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="820" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="spa" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=0;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="api" value="6: Solicita la compra con el&lt;br&gt;id del método de pago&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[JSON/HTTPS]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="api" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=0;exitY=0.9;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.9;entryDx=0;entryDy=0;entryPerimeter=0;" target="spa" value="10: Devuelve confirmación&lt;br&gt;o error&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[JSON/HTTPS]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="820" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="api" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=1;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;" target="db" value="3: Valida la sesión y&lt;br&gt;bloquea asientos libres&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[SQL/TCP]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1310" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="api" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=0;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="db" value="7: Comprueba que el&lt;br&gt;bloqueo sigue vigente&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[SQL/TCP]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="api" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=1;exitY=0.9;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.9;entryDx=0;entryDy=0;entryPerimeter=0;" target="db" value="9: Si se aprueba,&lt;br&gt;registra las entradas&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[SQL/TCP]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1310" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="spa" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="pay" value="5: Envía la tarjeta y recibe el&lt;br&gt;id del método de pago&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[Stripe.js, HTTPS]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="580" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="api" style="html=1;dashed=1;dashPattern=6 6;strokeColor=#555555;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;curved=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="pay" value="8: Crea y confirma el cobro&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;[API REST, HTTPS]&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1060" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t" parent="1" style="text;html=1;align=left;verticalAlign=top;fontColor=#333333;" value="&lt;font style=&quot;font-size:16px&quot;&gt;Vista diagrama dinamico: CineGest - CU-06 Comprar entradas&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Resume cómo se realiza la compra de entradas con pago mediante Stripe.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="900" x="20" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
